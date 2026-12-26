@@ -1,0 +1,42 @@
+{
+  "name": "crawlhub-mcp",
+  "version": "1.0.0",
+  "description": "Official CrawlHub MCP server client and stdio bridge for managing CrawlHub proxies, wallet billing, ISP subscriptions, datacenter rentals, and free proxy/robots tools from AI agents.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://crawlhub.ai/integrations/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3bet-crawl/crawlhub-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/3bet-crawl/crawlhub-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "crawlhub",
+    "proxies",
+    "residential-proxies",
+    "isp-proxies",
+    "datacenter-proxies",
+    "web-scraping",
+    "robots-txt"
+  ],
+  "bin": {
+    "crawlhub-mcp": "./bin/crawlhub-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/crawlhub-mcp.mjs",
+    "test": "node --test ./test/bridge.test.mjs"
+  }
+}

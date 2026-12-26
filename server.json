@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.crawlhub/mcp",
+  "title": "CrawlHub",
+  "description": "Manage CrawlHub residential, ISP, and datacenter proxies, wallet billing, account settings, and free proxy/robots.txt tools from AI agents.",
+  "websiteUrl": "https://crawlhub.ai/integrations/mcp/",
+  "repository": {
+    "url": "https://github.com/3bet-crawl/crawlhub-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://crawlhub.ai/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for public tools. Required for account, wallet, residential, datacenter, and ISP tools: Bearer ch_mcp_... (create at https://crawlhub.ai/dashboard/#keys).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
