@@ -1,5 +1,7 @@
 # CrawlHub MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-3bet-crawl-crawlhub-mcp-8c6f6f0c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-3bet-crawl-crawlhub-mcp-8c6f6f0c)
+
 Official Model Context Protocol (MCP) server for [CrawlHub](https://crawlhub.ai).
 
 Connect Claude Code, Cursor, VS Code, Windsurf, Claude Desktop, or any MCP client to **`https://crawlhub.ai/mcp`** to run every customer action available in the CrawlHub dashboard and free web tools.
